@@ -30,7 +30,7 @@
 		</data>
 		<key>ios-arm64/libKountSDK.a</key>
 		<data>
-		k5ZiT07fyDzzG4PU0MDHP5HK8jo=
+		OBT/eR6NPHNzOc8qHziINBg4lXQ=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Headers/KDataCollector.h</key>
 		<data>
@@ -58,17 +58,13 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/libKountSDK.a</key>
 		<data>
-		Lk8LMMvyyTTobFtPpc1FlZSz6Vw=
+		7XSyD5M25yT/4lB9lKxSLGGExXU=
 		</data>
 	</dict>
 	<key>files2</key>
 	<dict>
 		<key>ios-arm64/Headers/KDataCollector.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			eYU8dCmZQy8EvtH25+KyioChjYE=
-			</data>
 			<key>hash2</key>
 			<data>
 			vcZhzLPhQoLZ5RzF6nctxyLjjx6lG77seQ3wcZFAltI=
@@ -76,10 +72,6 @@
 		</dict>
 		<key>ios-arm64/Headers/KountAnalyticsViewController.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			uOL22l070iPkF5GUjsWTkKJ8Et0=
-			</data>
 			<key>hash2</key>
 			<data>
 			14+cMH+H34ZcQbAzGtXHw8X19I2oJNQrtAYluWEbesc=
@@ -87,10 +79,6 @@
 		</dict>
 		<key>ios-arm64/Headers/KountSDK.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			nyldxCzfa6zn8iD62uSx6Oss5O4=
-			</data>
 			<key>hash2</key>
 			<data>
 			W3TYn+4MGz+omY5JNSYWMZhjFC/YsiYGAsEoZl/PCjA=
@@ -98,10 +86,6 @@
 		</dict>
 		<key>ios-arm64/Headers/KountUmbrella.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			8D6EmHmB6q/7I0TTasIB1OrjXtI=
-			</data>
 			<key>hash2</key>
 			<data>
 			7UJ00sKN2a0sffbE2gb7tTo68gkhcyc35IjWyGetdY0=
@@ -109,10 +93,6 @@
 		</dict>
 		<key>ios-arm64/Headers/module.modulemap</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			6XMy3DzqJu6lOSNJKBvFXtSQZZg=
-			</data>
 			<key>hash2</key>
 			<data>
 			Riy5lSj+6lfYC73aT9tNfspk8GceDrzcQiYEAHdN2Zg=
@@ -120,10 +100,6 @@
 		</dict>
 		<key>ios-arm64/PrivacyInfo.xcprivacy</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			pGPCOm1V6JXOPl+fHvXI5LUqDwk=
-			</data>
 			<key>hash2</key>
 			<data>
 			ZnXhKxJ+0m719fl5VqR3mMKcBHAnDhPyKnbBAOUJ+o0=
@@ -131,21 +107,13 @@
 		</dict>
 		<key>ios-arm64/libKountSDK.a</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			k5ZiT07fyDzzG4PU0MDHP5HK8jo=
-			</data>
 			<key>hash2</key>
 			<data>
-			dR9NsBIYjl4101F4FK0qXKiNV43R+IUZoqLj0N3/2J8=
+			zp28knPZazhthTSnocdwQRBAj3kiL1RHmEXJOGk80eE=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Headers/KDataCollector.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			eYU8dCmZQy8EvtH25+KyioChjYE=
-			</data>
 			<key>hash2</key>
 			<data>
 			vcZhzLPhQoLZ5RzF6nctxyLjjx6lG77seQ3wcZFAltI=
@@ -153,10 +121,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Headers/KountAnalyticsViewController.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			uOL22l070iPkF5GUjsWTkKJ8Et0=
-			</data>
 			<key>hash2</key>
 			<data>
 			14+cMH+H34ZcQbAzGtXHw8X19I2oJNQrtAYluWEbesc=
@@ -164,10 +128,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Headers/KountSDK.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			nyldxCzfa6zn8iD62uSx6Oss5O4=
-			</data>
 			<key>hash2</key>
 			<data>
 			W3TYn+4MGz+omY5JNSYWMZhjFC/YsiYGAsEoZl/PCjA=
@@ -175,10 +135,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Headers/KountUmbrella.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			8D6EmHmB6q/7I0TTasIB1OrjXtI=
-			</data>
 			<key>hash2</key>
 			<data>
 			7UJ00sKN2a0sffbE2gb7tTo68gkhcyc35IjWyGetdY0=
@@ -186,10 +142,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Headers/module.modulemap</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			6XMy3DzqJu6lOSNJKBvFXtSQZZg=
-			</data>
 			<key>hash2</key>
 			<data>
 			Riy5lSj+6lfYC73aT9tNfspk8GceDrzcQiYEAHdN2Zg=
@@ -197,10 +149,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/PrivacyInfo.xcprivacy</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			pGPCOm1V6JXOPl+fHvXI5LUqDwk=
-			</data>
 			<key>hash2</key>
 			<data>
 			ZnXhKxJ+0m719fl5VqR3mMKcBHAnDhPyKnbBAOUJ+o0=
@@ -208,13 +156,9 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/libKountSDK.a</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			Lk8LMMvyyTTobFtPpc1FlZSz6Vw=
-			</data>
 			<key>hash2</key>
 			<data>
-			oxsP8nh2UzW3+/XudRLKCmXg8ko8T5YlZSh+VOMGtr0=
+			j28bxeNI8B23yC/VyAlWDrKiR0q1RP9E0RhAllSPGAE=
 			</data>
 		</dict>
 	</dict>
